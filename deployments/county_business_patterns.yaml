@@ -41,7 +41,9 @@ deployment:
   deployment_model:
     model_name: Central
     release_type: One release
-    release_type_details: Static
+    release_type_details: |
+      A static Round 1 demonstration using synthetic microdata. The Census Bureau announced the tables on April 3, 2023, so users could assess the proposed method [citation](#round1_announcement).
+      This entry covers the demonstration tables. As of December 12, 2026, the Census Bureau lists 2023 as the latest reference year for regular CBP data and gives no planned date for the 2024 release while it evaluates alternative disclosure avoidance methods [citation](#current_cbp_release).
     access_type: Non-interactive
   implementation:
     preprocessing_and_hyperparameter_tuning: '' # TODO: Fill in correct value
@@ -82,6 +84,22 @@ deployment:
         citation:
           url: https://www.census.gov/topics/business-economy/disclosure/data/tables/cbp-privacy-demonstration-tables.html
           title: 'CBP Differential Privacy Demonstration Tables: Round 1'
+      round1_announcement:
+        evidence_source_type: Formal publication by the deploying organization
+        citation:
+          url: https://www.census.gov/newsroom/press-releases/2023/proposed-disclosure-avoidance-measures-for-cbp.html
+          title: Census Bureau Invites Public Input on Proposed Disclosure Avoidance Measures for the County Business Patterns Program
+          year: 2023
+          month: April
+        comment: |
+          The Census Bureau announced the demonstration tables on April 3, 2023, and identified the underlying data as synthetic.
+      current_cbp_release:
+        evidence_source_type: Formal publication by the deploying organization
+        citation:
+          url: https://www.census.gov/programs-surveys/cbp/data.html
+          title: County Business Patterns Data
+        comment: |
+          Accessed December 12, 2026. This page tracks regular CBP releases. It also explains that the current review of disclosure avoidance methods follows a Department of Commerce administrative order prohibiting noise infusion.
       prdp_paper:
         evidence_source_type: Peer-reviewed publication
         citation:
